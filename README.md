@@ -24,7 +24,6 @@
 **Description:** I made a 2D Array project named Matrix. It's where the user inputs a single integer to each cell of the table and computes each row and column total.
 
 **Technologies Used:**
-- Scanner Class
 - 2D Array
 - Nested for loops
 
@@ -39,7 +38,6 @@
 **Description:** This program utilizes 3D Arrays. It contains a section, each having students and their enrolled subjects. The user inputs their grades in each subject where the program computes each individual student average grade and the whole section's average grade.
 
 **Technologies Used:**
-- Scanner Class
 - 3D Array
 - Nested for loop
 - Math
@@ -55,7 +53,6 @@
 **Description:** METHODSSS
 
 **Technologies Used:**
-- Scanner Class
 - Method
 - Switch statements
 
@@ -67,17 +64,18 @@
 ---
 
 ### 4. Managing Java Class Package with Methods and Recursion Task
-**Description:** METHODSSS
+**Description:** This program is menu-like interface.
 
 **Technologies Used:**
-- Scanner Class
 - Method
-- Switch statements
+- Recursive Method
+- Package
+- Imports
 
 **What I Learned:**
-- Methods.
+- More Methods, a recursive one, and package imports
 
-**Link:** [Lab Task #3](./Midterms/Lab_Task%234)
+**Link:** [Lab Task #4](./Midterms/Lab_Task%234)
 
 ---
 
