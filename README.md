@@ -49,6 +49,8 @@
 
 **Link:** [Lab Task #2](./Midterms/Lab_Task%232)
 
+---
+
 ### 3. StudentGradeMan MODIFIED
 **Description:** METHODSSS
 
@@ -61,6 +63,21 @@
 - Methods.
 
 **Link:** [Lab Task #3](./Midterms/Lab_Task%233)
+
+---
+
+### 4. Managing Java Class Package with Methods and Recursion Task
+**Description:** METHODSSS
+
+**Technologies Used:**
+- Scanner Class
+- Method
+- Switch statements
+
+**What I Learned:**
+- Methods.
+
+**Link:** [Lab Task #3](./Midterms/Lab_Task%234)
 
 ---
 
